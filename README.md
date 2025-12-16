@@ -43,15 +43,15 @@ FoodMate는 온디바이스 음식 인식 모델을 테스트하고 학습 성�
 
 ## 실행 화면
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ceff802a-8746-406c-b4d2-3585f1d0b67c" width="100" />
-  <img src="https://github.com/user-attachments/assets/024dd29e-fad3-4a3f-a22f-3d78289fe937" width="100" />
-  <img src="https://github.com/user-attachments/assets/95bc07f0-761e-4b77-9f0a-4f03badbfa65" width="100" />
-  <img src="https://github.com/user-attachments/assets/f259351d-cdcd-4cae-acce-29cae4525339" width="100" />
+  <img src="https://github.com/user-attachments/assets/ceff802a-8746-406c-b4d2-3585f1d0b67c" width="200" style="margin:5px;" />
+  <img src="https://github.com/user-attachments/assets/024dd29e-fad3-4a3f-a22f-3d78289fe937" width="200" style="margin:5px;" />
+  <img src="https://github.com/user-attachments/assets/95bc07f0-761e-4b77-9f0a-4f03badbfa65" width="200" style="margin:5px;" />
+  <img src="https://github.com/user-attachments/assets/f259351d-cdcd-4cae-acce-29cae4525339" width="200" style="margin:5px;" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/28473d06-067b-49b3-897e-385795fd4c63" width="100" />
-  <img src="https://github.com/user-attachments/assets/19292159-e0c7-4b30-9c3f-f618705caa7d" width="100" />
-  <img src="https://github.com/user-attachments/assets/92df0e01-be15-4ace-b316-6c19543d7cb8" width="100" />
-  <img src="https://github.com/user-attachments/assets/78934415-24e3-4e8b-ad8c-876c0cf4fa5d" width="100" />
+  <img src="https://github.com/user-attachments/assets/28473d06-067b-49b3-897e-385795fd4c63" width="200" style="margin:5px;" />
+  <img src="https://github.com/user-attachments/assets/19292159-e0c7-4b30-9c3f-f618705caa7d" width="200" style="margin:5px;" />
+  <img src="https://github.com/user-attachments/assets/92df0e01-be15-4ace-b316-6c19543d7cb8" width="200" style="margin:5px;" />
+  <img src="https://github.com/user-attachments/assets/78934415-24e3-4e8b-ad8c-876c0cf4fa5d" width="200" style="margin:5px;" />
 </p>
